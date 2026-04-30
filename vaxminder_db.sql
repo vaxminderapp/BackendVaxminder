@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Apr 29, 2026 at 10:44 PM
+-- Generation Time: Apr 30, 2026 at 02:51 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -54,7 +54,8 @@ INSERT INTO `alertas` (`idalerta`, `estado`, `fechaalerta`, `fechaenvio`, `mensa
 (9, 'pendiente', '2025-04-05', NULL, 'Proxima dosis de Influenza programada para el 2025-04-05', 'proximadosis', 9, 1008901234),
 (10, 'pendiente', '2025-07-12', NULL, 'Proxima dosis de Hepatitis B programada para el 2025-07-12', 'proximadosis', 10, 1009012345),
 (11, 'pendiente', '2034-09-30', NULL, 'Proxima dosis de Tetanos Td programada para el 2034-09-30', 'proximadosis', 11, 1010123456),
-(12, 'pendiente', '2024-06-15', NULL, 'Proxima dosis de COVID-19 Bivalente programada para el 2024-06-15', 'proximadosis', 12, 1001234567);
+(12, 'pendiente', '2024-06-15', NULL, 'Proxima dosis de COVID-19 Bivalente programada para el 2024-06-15', 'proximadosis', 12, 1001234567),
+(13, 'pendiente', '2025-11-10', NULL, 'Proxima dosis de Influenza programada para el 2025-11-10', 'proximadosis', 13, 1001234567);
 
 -- --------------------------------------------------------
 
@@ -142,7 +143,8 @@ INSERT INTO `registrovacunacion` (`idregistro`, `fechaaplicacion`, `lotevacuna`,
 (9, '2024-04-05', 'LOT2024FLU055', 1, 'Sin novedades', '2025-04-05', 8, 1008901234, 2),
 (10, '2024-07-12', 'LOT2024HEP031', 1, 'Inicio esquema Hep B', '2025-07-12', 9, 1009012345, 4),
 (11, '2024-09-30', 'LOT2024TET088', 1, 'Control anual', '2034-09-30', 10, 1010123456, 10),
-(12, '2024-06-15', ' LOT2024COV002', 1, 'Segunda dosis completada sin novedad', '2024-06-15', 2, 1001234567, 1);
+(12, '2024-06-15', ' LOT2024COV002', 1, 'Segunda dosis completada sin novedad', '2024-06-15', 2, 1001234567, 1),
+(13, '2024-11-10', 'LOT2024COV099', 2, 'Prueba de seguridad', '2025-11-10', 3, 1001234567, 2);
 
 -- --------------------------------------------------------
 
@@ -268,7 +270,7 @@ ALTER TABLE `vacunascatalogo`
 -- AUTO_INCREMENT for table `alertas`
 --
 ALTER TABLE `alertas`
-  MODIFY `idalerta` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
+  MODIFY `idalerta` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
 
 --
 -- AUTO_INCREMENT for table `centrosmedicos`
@@ -286,7 +288,7 @@ ALTER TABLE `historialpdf`
 -- AUTO_INCREMENT for table `registrovacunacion`
 --
 ALTER TABLE `registrovacunacion`
-  MODIFY `idregistro` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
+  MODIFY `idregistro` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
 
 --
 -- AUTO_INCREMENT for table `vacunascatalogo`
